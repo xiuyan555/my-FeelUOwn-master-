@@ -1,0 +1,11 @@
+# 使用浅色界面。
+config.THEME = "light"
+
+# 扫描课程演示使用的本地歌曲。
+config.local.MUSIC_FOLDERS = [r"D:\FeelUOwn-master\demo-music"]
+
+# 关闭淡入淡出，便于观察播放和暂停。
+config.PLAYBACK_CROSSFADE = False
+
+# 使用深色主题。
+config.THEME = "macos_dark"

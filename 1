@@ -1,0 +1,9 @@
+Set-Location -LiteralPath 'D:\FeelUOwn-master'
+
+$env:MPV_DYLIB_PATH = 'D:\FeelUOwn-master\native\mpv-1.dll'
+$env:PATH = 'D:\FeelUOwn-master\native;' + $env:PATH
+$env:FEELUOWN_USER_HOME = 'D:\FeelUOwn-master\demo-home'
+$env:FEELUOWN_LOCALE = 'zh_CN'
+$env:PYTHONUTF8 = '1'
+
+& 'D:\FeelUOwn-master\.venv-gui\Scripts\python.exe' -m feeluown --no-server --debug
